@@ -1,0 +1,20 @@
+README.md
+  s_e091ef00839dbf::t_f12df28ead4efa 3,9,16,24-25,28-30,47-89,93
+  s_e091ef00839dbf::t_af92ac2b7f1f3f 46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "e19a5fcf88b4ed2dc30c041557ab2338b539fc7c",
+  "prompts": {},
+  "sessions": {
+    "s_e091ef00839dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fed22-1402-7da1-81e1-d46f93b1a063",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Nicolas Mayne Nicholls <maynenichollsnicolas@gmail.com>"
+    }
+  }
+}
