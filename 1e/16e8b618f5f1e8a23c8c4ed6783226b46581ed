@@ -1,0 +1,21 @@
+README.md
+  s_e091ef00839dbf::t_ab62882218e204 42
+  s_e091ef00839dbf::t_1a3d9a23546432 20,26-28
+  s_e091ef00839dbf::t_2b55ecf3483861 1-19,21-25,29-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "1e16e8b618f5f1e8a23c8c4ed6783226b46581ed",
+  "prompts": {},
+  "sessions": {
+    "s_e091ef00839dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fed22-1402-7da1-81e1-d46f93b1a063",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
